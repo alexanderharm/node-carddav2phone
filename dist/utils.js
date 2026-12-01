@@ -192,7 +192,7 @@ export function utilParseVcard(vcard) {
         firstName = utilNameSanitize(names[1]);
     // get fullname
     let fullname = '';
-    if (vcf.get('n'))
+    if (vcf.get('fn'))
         fullname = vcf.get('fn').valueOf().toString().trim();
     // get org name
     let orgs = [];

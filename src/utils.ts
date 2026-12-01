@@ -231,7 +231,7 @@ export function utilParseVcard (vcard: any): any
 
     // get fullname
     let fullname: string = ''
-    if (vcf.get('n')) fullname = vcf.get('fn').valueOf().toString().trim()
+    if (vcf.get('fn')) fullname = vcf.get('fn').valueOf().toString().trim()
     
     // get org name
     let orgs: string[] = []
