@@ -6,7 +6,7 @@ import Vcf from 'vcf';
 import Xml2js from 'xml2js';
 import { fileURLToPath } from 'url';
 import { dirname } from 'path';
-const crypto = require("crypto");
+import crypto from 'crypto';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 export const settings = json.parse(fs.readFileSync(__dirname + '/../settings.json', { encoding: 'utf8' }));
